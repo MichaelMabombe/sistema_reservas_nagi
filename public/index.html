@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nagi Reservas - Login</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="bg-auth">
+    <main class="auth-shell">
+      <section class="auth-card">
+        <h1>Nagi Reservas</h1>
+        <p>Administra e reserva assentos sem deslocacao.</p>
+
+        <div class="tabs">
+          <button id="tab-login" class="tab active">Entrar</button>
+          <button id="tab-register" class="tab">Criar conta</button>
+        </div>
+
+        <form id="login-form" class="form">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="cliente@nagi.com" required />
+          <label>Senha</label>
+          <input type="password" name="password" placeholder="********" required />
+          <button type="submit">Entrar</button>
+        </form>
+
+        <form id="register-form" class="form hidden">
+          <label>Nome</label>
+          <input type="text" name="name" placeholder="Seu nome" required />
+          <label>Email</label>
+          <input type="email" name="email" placeholder="email@exemplo.com" required />
+          <label>Senha</label>
+          <input type="password" name="password" placeholder="Minimo 6 caracteres" required />
+          <button type="submit">Criar conta</button>
+        </form>
+
+        <p class="helper">
+          Demo admin: <strong>admin@nagi.com / admin123</strong><br />
+          Demo cliente: <strong>cliente@nagi.com / cliente123</strong>
+        </p>
+        <p id="auth-message" class="message"></p>
+      </section>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/auth.js"></script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App Cliente - Nagi Reservas</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="mobile-bg">
+    <header class="topbar">
+      <h1>App Cliente - Nagi</h1>
+      <div class="top-actions">
+        <span id="client-user"></span>
+        <button id="logout-btn">Sair</button>
+      </div>
+    </header>
+
+    <main class="container mobile-first">
+      <section class="card">
+        <h2>Viagens Disponiveis</h2>
+        <div id="trips-list" class="trip-list"></div>
+      </section>
+
+      <section class="card">
+        <h2>Minhas Reservas</h2>
+        <div id="my-reservations" class="reservation-list"></div>
+      </section>
+    </main>
+
+    <dialog id="reservation-modal">
+      <form id="reservation-form" method="dialog" class="modal-form">
+        <h3>Reservar Assento</h3>
+        <p id="selected-trip"></p>
+        <label>Assento</label>
+        <select id="seat-select" required></select>
+        <div class="modal-actions">
+          <button type="submit">Confirmar</button>
+          <button type="button" id="close-modal">Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="./js/api.js"></script>
+    <script src="./js/client.js"></script>
+  </body>
+</html>

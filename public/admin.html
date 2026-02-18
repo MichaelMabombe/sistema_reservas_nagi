@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel Admin - Nagi Reservas</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Painel Admin - Nagi</h1>
+      <div class="top-actions">
+        <span id="admin-user"></span>
+        <button id="logout-btn">Sair</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="stats-grid">
+        <article class="card stat"><h3>Clientes</h3><p id="stat-users">0</p></article>
+        <article class="card stat"><h3>Viagens</h3><p id="stat-trips">0</p></article>
+        <article class="card stat"><h3>Reservas</h3><p id="stat-reservations">0</p></article>
+        <article class="card stat"><h3>Receita</h3><p id="stat-revenue">0 MZN</p></article>
+      </section>
+
+      <section class="card">
+        <h2>Nova Viagem</h2>
+        <form id="trip-form" class="grid-form">
+          <input type="text" name="origin" placeholder="Origem" required />
+          <input type="text" name="destination" placeholder="Destino" required />
+          <input type="datetime-local" name="departureTime" required />
+          <input type="number" name="price" placeholder="Preco (MZN)" min="1" required />
+          <input type="number" name="totalSeats" placeholder="Total de assentos" min="1" required />
+          <button type="submit">Criar viagem</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Reservas</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cliente</th>
+                <th>Email</th>
+                <th>Rota</th>
+                <th>Partida</th>
+                <th>Assento</th>
+                <th>Preco</th>
+                <th>Recibo</th>
+              </tr>
+            </thead>
+            <tbody id="admin-reservations-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/admin.js"></script>
+  </body>
+</html>

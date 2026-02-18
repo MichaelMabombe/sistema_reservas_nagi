@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recibo - Nagi Reservas</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="receipt-bg">
+    <main class="receipt-card" id="receipt-card">
+      <h1>Recibo de Reserva</h1>
+      <p id="receipt-loading">A carregar recibo...</p>
+      <div id="receipt-content" class="hidden"></div>
+      <div class="receipt-actions">
+        <button onclick="window.print()">Imprimir</button>
+        <a href="./client.html">Voltar</a>
+      </div>
+    </main>
+    <script src="./js/api.js"></script>
+    <script src="./js/receipt.js"></script>
+  </body>
+</html>
